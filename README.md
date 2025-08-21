@@ -52,6 +52,10 @@ _Visualization of Feature Importance:_
 
 ![Feature-importance-graph](images/Feature-importance.png)
 
+_Dashboard:_
+![Dashboard-images](images/dash_1.png)
+![Dashboard-images](images/dash_2.png)
+
 _Predicted Sales versus Actual Sales Graph:_
 
 ![Subtotal-vs-Prediction-graph](images/sub-total-vs-prediction.png)

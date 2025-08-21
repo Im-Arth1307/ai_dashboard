@@ -1,5 +1,5 @@
 
-# Project Silent Talks
+# Time Series Forecasting Dashboard
 
 This project demonstrates time series forecasting using machine learning models like XGBoost and LightGBM. Built using Python and visualized with Matplotlib and Seaborn, it provides insights into trends and predictions using historical time series data.
 
@@ -62,6 +62,10 @@ _Predicted Sales versus Actual Sales Graph:_
 
 _Mean Square Precentage Error for Evaluation:_
 ![Mean Square Percentage Error](images/MSPE.png)
+
+_ML models used:_
+![Dashboard-images](images/dash_3.png)
+
 ## Future Improvements 
 
 - Add support for more time series datasets
